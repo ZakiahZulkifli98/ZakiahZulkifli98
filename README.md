@@ -61,9 +61,9 @@ I'm a Software Developer with experience in building web and mobile applications
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default&title_color=DB7093&icon_color=DB7093&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ZakiahZulkifli98&show_icons=true&theme=default&title_color=DB7093&icon_color=DB7093&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&title_color=DB7093&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ZakiahZulkifli98&layout=compact&title_color=DB7093&hide_border=true)
 
 ---
 
