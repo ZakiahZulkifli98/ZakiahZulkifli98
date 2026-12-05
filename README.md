@@ -73,14 +73,14 @@ A digital wedding invitation with RSVP submission, guest messages, countdown and
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ZakiahZulkifli98&show_icons=true&theme=default&title_color=DB7093&icon_color=DB7093&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZakiahZulkifli98&layout=compact&title_color=DB7093&hide_border=true" height="165" />
+  <img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" height="165" alt="Top Languages" />
 </p>
 
 ## 🌸 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ZakiahZulkifli98&theme=default&ring=DB7093&fire=DB7093&currStreakLabel=DB7093&hide_border=true" />
+  <img src="./profile/streak.svg" alt="Contribution Streak" />
 </p>
 
 ## 🌷 Contribution Activity
