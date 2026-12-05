@@ -70,34 +70,6 @@ A digital wedding invitation with RSVP submission, guest messages, countdown and
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
-  <img src="./profile/top-langs.svg" height="165" alt="Top Languages" />
-</p>
-
-## 🌸 Contribution Streak
-
-<p align="center">
-  <img src="./profile/streak.svg" alt="Contribution Streak" />
-</p>
-
-## 🌷 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ZakiahZulkifli98&bg_color=ffffff&color=DB7093&line=DB7093&point=F4A7C5&area=true&hide_border=true" width="100%" />
-</p>
-
-<!--
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ZakiahZulkifli98&theme=flat&no-frame=true&column=4&title_color=DB7093" />
-</p>
--->
----
-
 ## 📖 My Little Diary
 
 <p align="center">
